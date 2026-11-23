@@ -12,6 +12,8 @@
 ## Preprints & Documentation
 - Preprint PDF: `Preprints/beofold-distributed-protein-msm.pdf`
 - Preprint PDF: `Preprints/crv-science-public-apps-network.pdf`
+- Doc: `docs/SCIENTIFIC_METHODS.md`
+- Doc: `docs/USER_GUIDE.md`
 
 ## Standard Build & Test
 ```bash
